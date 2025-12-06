@@ -1,0 +1,28 @@
+{
+  "name": "budget-app-javascript",
+  "version": "1.0.0",
+  "description": "A responsive budget tracking app using JavaScript",
+  "main": "budget.js",
+  "scripts": {
+    "start": "live-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CodeExplainedRepo/Budget-App-JavaScript.git"
+  },
+  "keywords": [
+    "budget",
+    "tracker",
+    "javascript",
+    "live-server"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CodeExplainedRepo/Budget-App-JavaScript/issues"
+  },
+  "homepage": "https://github.com/CodeExplainedRepo/Budget-App-JavaScript#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
